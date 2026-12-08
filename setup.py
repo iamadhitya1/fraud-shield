@@ -2,7 +2,7 @@ from setuptools import setup, find_packages
 
 setup(
     name="fraud-shield",
-    version="1.0.1",
+    version="1.0.2",
     author="M. Adhitya",
     author_email="adhitya5119@gmail.com",
     description="Train, save, and run fraud detection on transaction data. Random Forest classifier with clean API.",
